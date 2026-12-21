@@ -45,8 +45,8 @@
 <text x="520" y="346" fill="#e8edf4" font-size="30" font-weight="600" style="font-variant-numeric:tabular-nums">93.74</text>
 <text x="520" y="370" fill="#8b96a8" font-size="14" style="font-variant-numeric:tabular-nums">-2.63 vs original</text>
 <text x="716" y="344" fill="#e8edf4" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">96.0</text>
-<text x="792" y="344" fill="#f2b45a" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">91.5</text>
-<text x="868" y="344" fill="#f2b45a" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">93.7</text>
+<text x="792" y="344" fill="#e8edf4" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">91.5</text>
+<text x="868" y="344" fill="#e8edf4" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">93.7</text>
 <text x="944" y="344" fill="#e8edf4" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">87.0</text>
 <text x="32" y="406" fill="#8b96a8" font-size="13">Scores 0–100, higher is better. A coloured sub-score differs from the original by 1 point or more. Source: evidence/official_scores/.</text>
 </svg>

@@ -71,7 +71,7 @@ for i, r in enumerate(rows):
           f'{d:+.2f} vs original</text>')
     for (k, _), x in zip(subs, sub_x):
         v = r[k]
-        fill = INK if i == 0 or abs(v - base[k]) < 1 else r["color"]
+        fill = INK
         a(f'<text x="{x + 66}" y="{y + 2}" fill="{fill}" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">{v:.1f}</text>')
     if i < 2:
         a(f'<line x1="32" y1="{y + 44}" x2="{W - 32}" y2="{y + 44}" stroke="{LINE}" stroke-opacity="0.6"/>')
