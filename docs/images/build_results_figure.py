@@ -76,7 +76,6 @@ for i, r in enumerate(rows):
     if i < 2:
         a(f'<line x1="32" y1="{y + 44}" x2="{W - 32}" y2="{y + 44}" stroke="{LINE}" stroke-opacity="0.6"/>')
 
-a(f'<text x="32" y="{H - 24}" fill="{MUTED}" font-size="13">Scores 0–100, higher is better. A coloured sub-score differs from the '
   f'original by 1 point or more. Source: evidence/official_scores/.</text>')
 a('</svg>')
 (ROOT / "docs/images/results.svg").write_text("\n".join(out) + "\n")
