@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" font-family="'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">GPTQ results on OmniDocBench v1.6</title>
+<desc id="d">On all 1,651 OmniDocBench v1.6 pages, the 8-bit GPTQ model scored 96.34 against 96.38 for the original, with a 20% smaller weights file. The 4-bit model scored 93.74.</desc>
+<rect x="0.5" y="0.5" width="959" height="429" rx="14" fill="#10151d" stroke="#2a3342"/>
+<text x="32" y="52" fill="#e8edf4" font-size="24" font-weight="600">8-bit weights keep the score with a 20% smaller file</text>
+<text x="32" y="80" fill="#8b96a8" font-size="15">PaddleOCR-VL-1.6 on all 1,651 OmniDocBench v1.6 pages, official evaluator, 24 concurrent region requests</text>
+<text x="200" y="128" fill="#8b96a8" font-size="14">Weights file</text>
+<text x="520" y="128" fill="#8b96a8" font-size="14">Overall score</text>
+<text x="716" y="128" fill="#8b96a8" font-size="14" text-anchor="end">Text</text>
+<text x="792" y="128" fill="#8b96a8" font-size="14" text-anchor="end">Tables</text>
+<text x="868" y="128" fill="#8b96a8" font-size="14" text-anchor="end">Formulas</text>
+<text x="944" y="128" fill="#8b96a8" font-size="14" text-anchor="end">Order</text>
+<line x1="32" y1="142" x2="928" y2="142" stroke="#2a3342"/>
+<circle cx="40" cy="180" r="6" fill="#9aa5b5"/>
+<text x="56" y="186" fill="#e8edf4" font-size="18" font-weight="600">BF16</text>
+<text x="56" y="208" fill="#8b96a8" font-size="14">Original model</text>
+<rect x="200" y="168" width="250" height="26" rx="5" fill="#1a212c"/>
+<rect x="200" y="168" width="250.0" height="26" rx="5" fill="#9aa5b5" fill-opacity="0.85"/>
+<text x="200" y="216" fill="#8b96a8" font-size="14" style="font-variant-numeric:tabular-nums">1.92 GB</text>
+<text x="520" y="190" fill="#e8edf4" font-size="30" font-weight="600" style="font-variant-numeric:tabular-nums">96.38</text>
+<text x="716" y="188" fill="#e8edf4" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">96.8</text>
+<text x="792" y="188" fill="#e8edf4" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">94.8</text>
+<text x="868" y="188" fill="#e8edf4" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">97.5</text>
+<text x="944" y="188" fill="#e8edf4" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">87.3</text>
+<line x1="32" y1="230" x2="928" y2="230" stroke="#2a3342" stroke-opacity="0.6"/>
+<circle cx="40" cy="258" r="6" fill="#5ec4b6"/>
+<text x="56" y="264" fill="#e8edf4" font-size="18" font-weight="600">W8A16</text>
+<text x="56" y="286" fill="#8b96a8" font-size="14">GPTQ 8-bit</text>
+<rect x="200" y="246" width="250" height="26" rx="5" fill="#1a212c"/>
+<rect x="200" y="246" width="198.9" height="26" rx="5" fill="#5ec4b6" fill-opacity="0.85"/>
+<text x="200" y="294" fill="#8b96a8" font-size="14" style="font-variant-numeric:tabular-nums">1.53 GB  −20%</text>
+<text x="520" y="268" fill="#e8edf4" font-size="30" font-weight="600" style="font-variant-numeric:tabular-nums">96.34</text>
+<text x="520" y="292" fill="#8b96a8" font-size="14" style="font-variant-numeric:tabular-nums">-0.03 vs original</text>
+<text x="716" y="266" fill="#e8edf4" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">96.7</text>
+<text x="792" y="266" fill="#e8edf4" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">94.9</text>
+<text x="868" y="266" fill="#e8edf4" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">97.4</text>
+<text x="944" y="266" fill="#e8edf4" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">87.2</text>
+<line x1="32" y1="308" x2="928" y2="308" stroke="#2a3342" stroke-opacity="0.6"/>
+<circle cx="40" cy="336" r="6" fill="#f2b45a"/>
+<text x="56" y="342" fill="#e8edf4" font-size="18" font-weight="600">W4A16</text>
+<text x="56" y="364" fill="#8b96a8" font-size="14">GPTQ 4-bit</text>
+<rect x="200" y="324" width="250" height="26" rx="5" fill="#1a212c"/>
+<rect x="200" y="324" width="172.9" height="26" rx="5" fill="#f2b45a" fill-opacity="0.85"/>
+<text x="200" y="372" fill="#8b96a8" font-size="14" style="font-variant-numeric:tabular-nums">1.33 GB  −31%</text>
+<text x="520" y="346" fill="#e8edf4" font-size="30" font-weight="600" style="font-variant-numeric:tabular-nums">93.74</text>
+<text x="520" y="370" fill="#8b96a8" font-size="14" style="font-variant-numeric:tabular-nums">-2.63 vs original</text>
+<text x="716" y="344" fill="#e8edf4" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">96.0</text>
+<text x="792" y="344" fill="#f2b45a" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">91.5</text>
+<text x="868" y="344" fill="#f2b45a" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">93.7</text>
+<text x="944" y="344" fill="#e8edf4" font-size="16" text-anchor="end" style="font-variant-numeric:tabular-nums">87.0</text>
+<text x="32" y="406" fill="#8b96a8" font-size="13">Scores 0–100, higher is better. A coloured sub-score differs from the original by 1 point or more. Source: evidence/official_scores/.</text>
+</svg>
